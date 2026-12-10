@@ -103,7 +103,7 @@
   </latex>
 
   <!-- The embed-button makes it easy to copy the code for an iframe into your LMS -->
-  <html visibility="public" embed-button="yes">
+  <html visibility="unlisted" embed-button="yes">
     <brandlogo url="https://www.framingham.edu" source="FSU__Shield_Full_Color.png" />
     <chunking level="0" /> 
     <navigation depth="0"/>
