@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+
+   <xi:include href="./docinfo.ptx" />
+
+  <article xml:id="math-123">
+    <title>MATH 123 Introduction to Functions</title>
+    <subtitle>Spring 2027 Semester</subtitle>
+  <!--<xi:include href="./frontmatter.ptx" />-->
+    <xi:include href="./carotel-and-pretext.ptx" />
+
+  </article>
+
+</pretext>
